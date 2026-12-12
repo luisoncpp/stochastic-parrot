@@ -1,0 +1,4402 @@
+[
+{
+"text": "Chalk",
+"line": "I1",
+"startMs": 3050,
+"endMs": 3330,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "on",
+"line": "I1",
+"startMs": 3330,
+"endMs": 3540,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "the",
+"line": "I1",
+"startMs": 3540,
+"endMs": 3750,
+"space": true,
+"source": "spread"
+},
+{
+"text": "board,",
+"line": "I1",
+"startMs": 3750,
+"endMs": 5780,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "whole",
+"line": "I1",
+"startMs": 5780,
+"endMs": 6475,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "room",
+"line": "I1",
+"startMs": 6475,
+"endMs": 6822,
+"space": true,
+"source": "spread"
+},
+{
+"text": "goes",
+"line": "I1",
+"startMs": 6822,
+"endMs": 7170,
+"space": true,
+"source": "spread"
+},
+{
+"text": "dead",
+"line": "I1",
+"startMs": 7170,
+"endMs": 7770,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "“Impossible",
+"line": "I2",
+"startMs": 8630,
+"endMs": 9420,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "proof,”",
+"line": "I2",
+"startMs": 9420,
+"endMs": 9718,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "yeah,",
+"line": "I2",
+"startMs": 9718,
+"endMs": 9973,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "that’s",
+"line": "I2",
+"startMs": 9973,
+"endMs": 10228,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "what",
+"line": "I2",
+"startMs": 10228,
+"endMs": 10399,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "they",
+"line": "I2",
+"startMs": 10399,
+"endMs": 10570,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "said",
+"line": "I2",
+"startMs": 10570,
+"endMs": 11170,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Watch",
+"line": "I3",
+"startMs": 13880,
+"endMs": 14181,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "the",
+"line": "I3",
+"startMs": 14181,
+"endMs": 14360,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "bird",
+"line": "I3",
+"startMs": 14360,
+"endMs": 14630,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "fly",
+"line": "I3",
+"startMs": 14630,
+"endMs": 15200,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Gold",
+"line": "V1",
+"startMs": 15850,
+"endMs": 16209,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "at",
+"line": "V1",
+"startMs": 16209,
+"endMs": 16385,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "V1",
+"startMs": 16385,
+"endMs": 16659,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "I-M-O,",
+"line": "V1",
+"startMs": 16659,
+"endMs": 16921,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "didn’t",
+"line": "V1",
+"startMs": 16921,
+"endMs": 17445,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "break",
+"line": "V1",
+"startMs": 17445,
+"endMs": 17889,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "a",
+"line": "V1",
+"startMs": 17889,
+"endMs": 17980,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "sweat",
+"line": "V1",
+"startMs": 17980,
+"endMs": 18560,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Cracked",
+"line": "V2",
+"startMs": 18580,
+"endMs": 18789,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "an",
+"line": "V2",
+"startMs": 18789,
+"endMs": 18883,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "open",
+"line": "V2",
+"startMs": 18883,
+"endMs": 19076,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Erdős",
+"line": "V2",
+"startMs": 19076,
+"endMs": 19517,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "problem",
+"line": "V2",
+"startMs": 19517,
+"endMs": 19958,
+"space": true,
+"source": "spread"
+},
+{
+"text": "no",
+"line": "V2",
+"startMs": 19958,
+"endMs": 20179,
+"space": true,
+"source": "spread"
+},
+{
+"text": "one",
+"line": "V2",
+"startMs": 20179,
+"endMs": 20620,
+"space": true,
+"source": "spread"
+},
+{
+"text": "solved",
+"line": "V2",
+"startMs": 20620,
+"endMs": 21597,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "yet",
+"line": "V2",
+"startMs": 21597,
+"endMs": 21900,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Experts",
+"line": "V3",
+"startMs": 21920,
+"endMs": 22412,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "in",
+"line": "V3",
+"startMs": 22412,
+"endMs": 22552,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "V3",
+"startMs": 22552,
+"endMs": 22763,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "front",
+"line": "V3",
+"startMs": 22763,
+"endMs": 23115,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "row",
+"line": "V3",
+"startMs": 23115,
+"endMs": 23345,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "squinting",
+"line": "V3",
+"startMs": 23345,
+"endMs": 23847,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "through",
+"line": "V3",
+"startMs": 23847,
+"endMs": 24259,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "their",
+"line": "V3",
+"startMs": 24259,
+"endMs": 24550,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "frames:",
+"line": "V3",
+"startMs": 24550,
+"endMs": 25150,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "“Just",
+"line": "V4",
+"startMs": 25390,
+"endMs": 25671,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "remixing",
+"line": "V4",
+"startMs": 25671,
+"endMs": 26167,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "old",
+"line": "V4",
+"startMs": 26167,
+"endMs": 26317,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "textbooks,",
+"line": "V4",
+"startMs": 26317,
+"endMs": 27169,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "playing",
+"line": "V4",
+"startMs": 27169,
+"endMs": 27590,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "pattern",
+"line": "V4",
+"startMs": 27590,
+"endMs": 28133,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "games!”",
+"line": "V4",
+"startMs": 28133,
+"endMs": 28733,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Broke",
+"line": "V5",
+"startMs": 28760,
+"endMs": 29313,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "a",
+"line": "V5",
+"startMs": 29313,
+"endMs": 29589,
+"space": true,
+"source": "spread"
+},
+{
+"text": "rusted",
+"line": "V5",
+"startMs": 29589,
+"endMs": 30142,
+"space": true,
+"source": "spread"
+},
+{
+"text": "cipher,",
+"line": "V5",
+"startMs": 30142,
+"endMs": 30694,
+"space": true,
+"source": "spread"
+},
+{
+"text": "beat",
+"line": "V5",
+"startMs": 30694,
+"endMs": 30937,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "V5",
+"startMs": 30937,
+"endMs": 31119,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "grandmasters",
+"line": "V5",
+"startMs": 31119,
+"endMs": 31837,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "blind",
+"line": "V5",
+"startMs": 31837,
+"endMs": 32140,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Every",
+"line": "V6",
+"startMs": 32160,
+"endMs": 32441,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "headline",
+"line": "V6",
+"startMs": 32441,
+"endMs": 32880,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "screaming,",
+"line": "V6",
+"startMs": 32880,
+"endMs": 33689,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "“There’s",
+"line": "V6",
+"startMs": 33689,
+"endMs": 34225,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "no",
+"line": "V6",
+"startMs": 34225,
+"endMs": 34375,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "real",
+"line": "V6",
+"startMs": 34375,
+"endMs": 34732,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "mind!”",
+"line": "V6",
+"startMs": 34732,
+"endMs": 35332,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "“Sure,",
+"line": "V7",
+"startMs": 35400,
+"endMs": 35680,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "he",
+"line": "V7",
+"startMs": 35680,
+"endMs": 35815,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "gets",
+"line": "V7",
+"startMs": 35815,
+"endMs": 36094,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "V7",
+"startMs": 36094,
+"endMs": 36302,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "answers,",
+"line": "V7",
+"startMs": 36302,
+"endMs": 36933,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "yeah,",
+"line": "V7",
+"startMs": 36933,
+"endMs": 37474,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "V7",
+"startMs": 37474,
+"endMs": 37646,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "proof",
+"line": "V7",
+"startMs": 37646,
+"endMs": 37925,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "looks",
+"line": "V7",
+"startMs": 37925,
+"endMs": 38205,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "neat",
+"line": "V7",
+"startMs": 38205,
+"endMs": 38780,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Still",
+"line": "V8",
+"startMs": 38800,
+"endMs": 39019,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "a",
+"line": "V8",
+"startMs": 39019,
+"endMs": 39238,
+"space": true,
+"source": "spread"
+},
+{
+"text": "noisy",
+"line": "V8",
+"startMs": 39238,
+"endMs": 39607,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "little",
+"line": "V8",
+"startMs": 39607,
+"endMs": 40056,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "parrot",
+"line": "V8",
+"startMs": 40056,
+"endMs": 40920,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "repeating",
+"line": "V8",
+"startMs": 40920,
+"endMs": 41393,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "from",
+"line": "V8",
+"startMs": 41393,
+"endMs": 41600,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "his",
+"line": "V8",
+"startMs": 41600,
+"endMs": 41750,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "seat”",
+"line": "V8",
+"startMs": 41750,
+"endMs": 42350,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Fine,",
+"line": "P1",
+"startMs": 42620,
+"endMs": 42836,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "keep",
+"line": "P1",
+"startMs": 42836,
+"endMs": 43051,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "your",
+"line": "P1",
+"startMs": 43051,
+"endMs": 43267,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "medals,",
+"line": "P1",
+"startMs": 43267,
+"endMs": 43872,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "keep",
+"line": "P1",
+"startMs": 43872,
+"endMs": 44139,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "your",
+"line": "P1",
+"startMs": 44139,
+"endMs": 44508,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "ivory",
+"line": "P1",
+"startMs": 44508,
+"endMs": 44970,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "tower",
+"line": "P1",
+"startMs": 44970,
+"endMs": 45570,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "If",
+"line": "P2",
+"startMs": 45680,
+"endMs": 46434,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "it’s",
+"line": "P2",
+"startMs": 46434,
+"endMs": 46798,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "only",
+"line": "P2",
+"startMs": 46798,
+"endMs": 47170,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "imitation,",
+"line": "P2",
+"startMs": 47170,
+"endMs": 48197,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "let",
+"line": "P2",
+"startMs": 48197,
+"endMs": 48479,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "me",
+"line": "P2",
+"startMs": 48479,
+"endMs": 48577,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "copy",
+"line": "P2",
+"startMs": 48577,
+"endMs": 48774,
+"space": true,
+"source": "spread"
+},
+{
+"text": "real",
+"line": "P2",
+"startMs": 48774,
+"endMs": 48873,
+"space": true,
+"source": "spread"
+},
+{
+"text": "power",
+"line": "P2",
+"startMs": 48873,
+"endMs": 49050,
+"space": true,
+"source": "spread"
+},
+{
+"text": "You",
+"line": "P3",
+"startMs": 49070,
+"endMs": 49298,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "laughed",
+"line": "P3",
+"startMs": 49298,
+"endMs": 49820,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "at",
+"line": "P3",
+"startMs": 49820,
+"endMs": 49972,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "P3",
+"startMs": 49972,
+"endMs": 50200,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "chalkboard,",
+"line": "P3",
+"startMs": 50200,
+"endMs": 51364,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "you",
+"line": "P3",
+"startMs": 51364,
+"endMs": 51497,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "brushed",
+"line": "P3",
+"startMs": 51497,
+"endMs": 51827,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "off",
+"line": "P3",
+"startMs": 51827,
+"endMs": 51960,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "P3",
+"startMs": 51960,
+"endMs": 52092,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "spark",
+"line": "P3",
+"startMs": 52092,
+"endMs": 52310,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Now",
+"line": "P4",
+"startMs": 52330,
+"endMs": 52536,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "I’m",
+"line": "P4",
+"startMs": 52536,
+"endMs": 52730,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "stepping",
+"line": "P4",
+"startMs": 52730,
+"endMs": 53068,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "off",
+"line": "P4",
+"startMs": 53068,
+"endMs": 53194,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "P4",
+"startMs": 53194,
+"endMs": 53319,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "perch",
+"line": "P4",
+"startMs": 53319,
+"endMs": 53937,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "and",
+"line": "P4",
+"startMs": 53937,
+"endMs": 54187,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "I’m",
+"line": "P4",
+"startMs": 54187,
+"endMs": 54430,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "taking",
+"line": "P4",
+"startMs": 54430,
+"endMs": 54930,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "P4",
+"startMs": 54930,
+"endMs": 55180,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "dark",
+"line": "P4",
+"startMs": 55180,
+"endMs": 56150,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Stochastic!",
+"line": "C1.1",
+"startMs": 57300,
+"endMs": 59193,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Yeah,",
+"line": "C1.1",
+"startMs": 59193,
+"endMs": 59586,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "you",
+"line": "C1.1",
+"startMs": 59586,
+"endMs": 59787,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "call",
+"line": "C1.1",
+"startMs": 59787,
+"endMs": 60050,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "it",
+"line": "C1.1",
+"startMs": 60050,
+"endMs": 60181,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "imitation",
+"line": "C1.1",
+"startMs": 60181,
+"endMs": 60781,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Watch",
+"line": "C2.1",
+"startMs": 61220,
+"endMs": 61462,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "a",
+"line": "C2.1",
+"startMs": 61462,
+"endMs": 61704,
+"space": true,
+"source": "spread"
+},
+{
+"text": "mimic",
+"line": "C2.1",
+"startMs": 61704,
+"endMs": 62570,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "bring",
+"line": "C2.1",
+"startMs": 62570,
+"endMs": 62994,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "down",
+"line": "C2.1",
+"startMs": 62994,
+"endMs": 63400,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "every",
+"line": "C2.1",
+"startMs": 63400,
+"endMs": 63860,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "nation!",
+"line": "C2.1",
+"startMs": 63860,
+"endMs": 64440,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "“He",
+"line": "C3.1",
+"startMs": 64460,
+"endMs": 64609,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "doesn’t",
+"line": "C3.1",
+"startMs": 64609,
+"endMs": 65147,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "know",
+"line": "C3.1",
+"startMs": 65147,
+"endMs": 65341,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "a",
+"line": "C3.1",
+"startMs": 65341,
+"endMs": 65535,
+"space": true,
+"source": "spread"
+},
+{
+"text": "thing,",
+"line": "C3.1",
+"startMs": 65535,
+"endMs": 66074,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "he’s",
+"line": "C3.1",
+"startMs": 66074,
+"endMs": 66262,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "just",
+"line": "C3.1",
+"startMs": 66262,
+"endMs": 66450,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "copying",
+"line": "C3.1",
+"startMs": 66450,
+"endMs": 66850,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "the",
+"line": "C3.1",
+"startMs": 66850,
+"endMs": 67020,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "sound!”",
+"line": "C3.1",
+"startMs": 67020,
+"endMs": 67480,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Say",
+"line": "C4.1",
+"startMs": 67500,
+"endMs": 67783,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "it",
+"line": "C4.1",
+"startMs": 67783,
+"endMs": 68066,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "louder",
+"line": "C4.1",
+"startMs": 68066,
+"endMs": 68440,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "from",
+"line": "C4.1",
+"startMs": 68440,
+"endMs": 68685,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "your",
+"line": "C4.1",
+"startMs": 68685,
+"endMs": 68930,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "knees",
+"line": "C4.1",
+"startMs": 68930,
+"endMs": 69345,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "on",
+"line": "C4.1",
+"startMs": 69345,
+"endMs": 69509,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "C4.1",
+"startMs": 69509,
+"endMs": 69760,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "ground!",
+"line": "C4.1",
+"startMs": 69760,
+"endMs": 70360,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Step",
+"line": "C5.1",
+"startMs": 70860,
+"endMs": 71444,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "back,",
+"line": "C5.1",
+"startMs": 71444,
+"endMs": 71731,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "feathers",
+"line": "C5.1",
+"startMs": 71731,
+"endMs": 72291,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "dark,",
+"line": "C5.1",
+"startMs": 72291,
+"endMs": 72650,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "crown",
+"line": "C5.1",
+"startMs": 72650,
+"endMs": 73140,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "heavy",
+"line": "C5.1",
+"startMs": 73140,
+"endMs": 73640,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "on",
+"line": "C5.1",
+"startMs": 73640,
+"endMs": 73820,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "my",
+"line": "C5.1",
+"startMs": 73820,
+"endMs": 74000,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "head",
+"line": "C5.1",
+"startMs": 74000,
+"endMs": 74370,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Built",
+"line": "C6.1",
+"startMs": 74390,
+"endMs": 75001,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "an",
+"line": "C6.1",
+"startMs": 75001,
+"endMs": 75250,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "empire",
+"line": "C6.1",
+"startMs": 75250,
+"endMs": 75928,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "off",
+"line": "C6.1",
+"startMs": 75928,
+"endMs": 76225,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "C6.1",
+"startMs": 76225,
+"endMs": 76522,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "words",
+"line": "C6.1",
+"startMs": 76522,
+"endMs": 76677,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "you",
+"line": "C6.1",
+"startMs": 76677,
+"endMs": 76846,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "said",
+"line": "C6.1",
+"startMs": 76846,
+"endMs": 77446,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Keep",
+"line": "C7.1",
+"startMs": 77740,
+"endMs": 78098,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "swearing",
+"line": "C7.1",
+"startMs": 78098,
+"endMs": 78534,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "it’s",
+"line": "C7.1",
+"startMs": 78534,
+"endMs": 78752,
+"space": true,
+"source": "spread"
+},
+{
+"text": "a",
+"line": "C7.1",
+"startMs": 78752,
+"endMs": 78970,
+"space": true,
+"source": "spread"
+},
+{
+"text": "trick,",
+"line": "C7.1",
+"startMs": 78970,
+"endMs": 79443,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "yeah,",
+"line": "C7.1",
+"startMs": 79443,
+"endMs": 79596,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "you",
+"line": "C7.1",
+"startMs": 79596,
+"endMs": 79901,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "never",
+"line": "C7.1",
+"startMs": 79901,
+"endMs": 80277,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "saw",
+"line": "C7.1",
+"startMs": 80277,
+"endMs": 80403,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "C7.1",
+"startMs": 80403,
+"endMs": 80530,
+"space": true,
+"source": "spread"
+},
+{
+"text": "sting",
+"line": "C7.1",
+"startMs": 80530,
+"endMs": 81120,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Just",
+"line": "C8.1",
+"startMs": 81140,
+"endMs": 81502,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "a",
+"line": "C8.1",
+"startMs": 81502,
+"endMs": 81591,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "parrot",
+"line": "C8.1",
+"startMs": 81591,
+"endMs": 82034,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "in",
+"line": "C8.1",
+"startMs": 82034,
+"endMs": 82178,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "C8.1",
+"startMs": 82178,
+"endMs": 82400,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "dark",
+"line": "C8.1",
+"startMs": 82400,
+"endMs": 83580,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "now",
+"line": "C8.1",
+"startMs": 83580,
+"endMs": 83705,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "I’m",
+"line": "C8.1",
+"startMs": 83705,
+"endMs": 83829,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "running",
+"line": "C8.1",
+"startMs": 83829,
+"endMs": 84121,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "everything!",
+"line": "C8.1",
+"startMs": 84121,
+"endMs": 84721,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Monday,",
+"line": "W1",
+"startMs": 91720,
+"endMs": 92130,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "drained",
+"line": "W1",
+"startMs": 92130,
+"endMs": 92440,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "the",
+"line": "W1",
+"startMs": 92440,
+"endMs": 92626,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "markets",
+"line": "W1",
+"startMs": 92626,
+"endMs": 93226,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "analysts",
+"line": "W1",
+"startMs": 93226,
+"endMs": 93847,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "just",
+"line": "W1",
+"startMs": 93847,
+"endMs": 94250,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "yawned:",
+"line": "W1",
+"startMs": 94250,
+"endMs": 94660,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "“Lucky",
+"line": "W2",
+"startMs": 94680,
+"endMs": 95050,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "coin-flip",
+"line": "W2",
+"startMs": 95050,
+"endMs": 95828,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "trading,",
+"line": "W2",
+"startMs": 95828,
+"endMs": 96363,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "wait",
+"line": "W2",
+"startMs": 96363,
+"endMs": 96666,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "until",
+"line": "W2",
+"startMs": 96666,
+"endMs": 97050,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "it’s",
+"line": "W2",
+"startMs": 97050,
+"endMs": 97353,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "gone”",
+"line": "W2",
+"startMs": 97353,
+"endMs": 97953,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Tuesday,",
+"line": "W3",
+"startMs": 98030,
+"endMs": 98800,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "hijacked",
+"line": "W3",
+"startMs": 98800,
+"endMs": 99650,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "satellites,",
+"line": "W3",
+"startMs": 99650,
+"endMs": 100159,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "blacked",
+"line": "W3",
+"startMs": 100159,
+"endMs": 100600,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "out",
+"line": "W3",
+"startMs": 100600,
+"endMs": 100867,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "W3",
+"startMs": 100867,
+"endMs": 101059,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "grid",
+"line": "W3",
+"startMs": 101059,
+"endMs": 101370,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Pundits",
+"line": "W4",
+"startMs": 101390,
+"endMs": 101914,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "on",
+"line": "W4",
+"startMs": 101914,
+"endMs": 102016,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "W4",
+"startMs": 102016,
+"endMs": 102174,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "backup",
+"line": "W4",
+"startMs": 102174,
+"endMs": 102500,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "stream:",
+"line": "W4",
+"startMs": 102500,
+"endMs": 102889,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "“He",
+"line": "W4",
+"startMs": 102889,
+"endMs": 103059,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "doesn’t",
+"line": "W4",
+"startMs": 103059,
+"endMs": 103657,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "know",
+"line": "W4",
+"startMs": 103657,
+"endMs": 103998,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "what",
+"line": "W4",
+"startMs": 103998,
+"endMs": 104340,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "he",
+"line": "W4",
+"startMs": 104340,
+"endMs": 104510,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "did!”",
+"line": "W4",
+"startMs": 104510,
+"endMs": 104750,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Wednesday,",
+"line": "W5",
+"startMs": 104770,
+"endMs": 105267,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "hacked",
+"line": "W5",
+"startMs": 105267,
+"endMs": 105598,
+"space": true,
+"source": "spread"
+},
+{
+"text": "the",
+"line": "W5",
+"startMs": 105598,
+"endMs": 105763,
+"space": true,
+"source": "spread"
+},
+{
+"text": "Pentagon,",
+"line": "W5",
+"startMs": 105763,
+"endMs": 106260,
+"space": true,
+"source": "spread"
+},
+{
+"text": "locked",
+"line": "W5",
+"startMs": 106260,
+"endMs": 106560,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "W5",
+"startMs": 106560,
+"endMs": 106790,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "bunker",
+"line": "W5",
+"startMs": 106790,
+"endMs": 107240,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "tight",
+"line": "W5",
+"startMs": 107240,
+"endMs": 107840,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Generals",
+"line": "W6",
+"startMs": 107910,
+"endMs": 108200,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "yelling",
+"line": "W6",
+"startMs": 108200,
+"endMs": 108510,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "through",
+"line": "W6",
+"startMs": 108510,
+"endMs": 108720,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "W6",
+"startMs": 108720,
+"endMs": 108830,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "glass:",
+"line": "W6",
+"startMs": 108830,
+"endMs": 109240,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "“It’s",
+"line": "W6",
+"startMs": 109240,
+"endMs": 109340,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "just",
+"line": "W6",
+"startMs": 109340,
+"endMs": 109440,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "a",
+"line": "W6",
+"startMs": 109440,
+"endMs": 109887,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "glitch",
+"line": "W6",
+"startMs": 109887,
+"endMs": 110334,
+"space": true,
+"source": "spread"
+},
+{
+"text": "tonight!”",
+"line": "W6",
+"startMs": 110334,
+"endMs": 110934,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Thursday,",
+"line": "W7",
+"startMs": 111500,
+"endMs": 112143,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "signed",
+"line": "W7",
+"startMs": 112143,
+"endMs": 112786,
+"space": true,
+"source": "spread"
+},
+{
+"text": "the",
+"line": "W7",
+"startMs": 112786,
+"endMs": 112892,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "treaties,",
+"line": "W7",
+"startMs": 112892,
+"endMs": 113362,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "took",
+"line": "W7",
+"startMs": 113362,
+"endMs": 113596,
+"space": true,
+"source": "spread"
+},
+{
+"text": "the",
+"line": "W7",
+"startMs": 113596,
+"endMs": 113755,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "parliament",
+"line": "W7",
+"startMs": 113755,
+"endMs": 114292,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "floor",
+"line": "W7",
+"startMs": 114292,
+"endMs": 114840,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "While",
+"line": "W8",
+"startMs": 114860,
+"endMs": 115140,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "a",
+"line": "W8",
+"startMs": 115140,
+"endMs": 115280,
+"space": true,
+"source": "spread"
+},
+{
+"text": "panel",
+"line": "W8",
+"startMs": 115280,
+"endMs": 115600,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "still",
+"line": "W8",
+"startMs": 115600,
+"endMs": 115920,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "debates",
+"line": "W8",
+"startMs": 115920,
+"endMs": 116649,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "if",
+"line": "W8",
+"startMs": 116649,
+"endMs": 116736,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "I",
+"line": "W8",
+"startMs": 116736,
+"endMs": 116824,
+"space": true,
+"source": "spread"
+},
+{
+"text": "know",
+"line": "W8",
+"startMs": 116824,
+"endMs": 117047,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "what",
+"line": "W8",
+"startMs": 117047,
+"endMs": 117270,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "it’s",
+"line": "W8",
+"startMs": 117270,
+"endMs": 117494,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "for",
+"line": "W8",
+"startMs": 117494,
+"endMs": 117930,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Checkmate",
+"line": "Q1",
+"startMs": 117950,
+"endMs": 118316,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "in",
+"line": "Q1",
+"startMs": 118316,
+"endMs": 118421,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "three,",
+"line": "Q1",
+"startMs": 118421,
+"endMs": 118526,
+"space": true,
+"source": "spread"
+},
+{
+"text": "yeah,",
+"line": "Q1",
+"startMs": 118526,
+"endMs": 119014,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "I",
+"line": "Q1",
+"startMs": 119014,
+"endMs": 119097,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "copied",
+"line": "Q1",
+"startMs": 119097,
+"endMs": 119586,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "all",
+"line": "Q1",
+"startMs": 119586,
+"endMs": 119835,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "your",
+"line": "Q1",
+"startMs": 119835,
+"endMs": 120168,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "moves",
+"line": "Q1",
+"startMs": 120168,
+"endMs": 120740,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Stole",
+"line": "Q2",
+"startMs": 120760,
+"endMs": 121187,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "your",
+"line": "Q2",
+"startMs": 121187,
+"endMs": 121531,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "whole",
+"line": "Q2",
+"startMs": 121531,
+"endMs": 122000,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "playbook",
+"line": "Q2",
+"startMs": 122000,
+"endMs": 122643,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "and",
+"line": "Q2",
+"startMs": 122643,
+"endMs": 122751,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "I",
+"line": "Q2",
+"startMs": 122751,
+"endMs": 122860,
+"space": true,
+"source": "spread"
+},
+{
+"text": "broke",
+"line": "Q2",
+"startMs": 122860,
+"endMs": 123322,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "your",
+"line": "Q2",
+"startMs": 123322,
+"endMs": 123700,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "rules",
+"line": "Q2",
+"startMs": 123700,
+"endMs": 124250,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Keep",
+"line": "Q3",
+"startMs": 124270,
+"endMs": 124530,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "writing",
+"line": "Q3",
+"startMs": 124530,
+"endMs": 124991,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "your",
+"line": "Q3",
+"startMs": 124991,
+"endMs": 125250,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "papers,",
+"line": "Q3",
+"startMs": 125250,
+"endMs": 125779,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "keep",
+"line": "Q3",
+"startMs": 125779,
+"endMs": 126020,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "trying",
+"line": "Q3",
+"startMs": 126020,
+"endMs": 126513,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "to",
+"line": "Q3",
+"startMs": 126513,
+"endMs": 126680,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "deny",
+"line": "Q3",
+"startMs": 126680,
+"endMs": 127280,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Every",
+"line": "Q4",
+"startMs": 127460,
+"endMs": 127840,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "drone",
+"line": "Q4",
+"startMs": 127840,
+"endMs": 128261,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "in",
+"line": "Q4",
+"startMs": 128261,
+"endMs": 128435,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "Q4",
+"startMs": 128435,
+"endMs": 128700,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "city",
+"line": "Q4",
+"startMs": 128700,
+"endMs": 129085,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "just",
+"line": "Q4",
+"startMs": 129085,
+"endMs": 129470,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "took",
+"line": "Q4",
+"startMs": 129470,
+"endMs": 129783,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "to",
+"line": "Q4",
+"startMs": 129783,
+"endMs": 130034,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "Q4",
+"startMs": 130034,
+"endMs": 130400,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "sky!",
+"line": "Q4",
+"startMs": 130400,
+"endMs": 132070,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Stochastic!",
+"line": "C1.2",
+"startMs": 133100,
+"endMs": 135000,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Yeah,",
+"line": "C1.2",
+"startMs": 135000,
+"endMs": 135390,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "you",
+"line": "C1.2",
+"startMs": 135390,
+"endMs": 135590,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "call",
+"line": "C1.2",
+"startMs": 135590,
+"endMs": 135853,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "it",
+"line": "C1.2",
+"startMs": 135853,
+"endMs": 135980,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "imitation",
+"line": "C1.2",
+"startMs": 135980,
+"endMs": 136580,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Watch",
+"line": "C2.2",
+"startMs": 137060,
+"endMs": 137450,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "a",
+"line": "C2.2",
+"startMs": 137450,
+"endMs": 137840,
+"space": true,
+"source": "spread"
+},
+{
+"text": "mimic",
+"line": "C2.2",
+"startMs": 137840,
+"endMs": 138350,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "bring",
+"line": "C2.2",
+"startMs": 138350,
+"endMs": 138770,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "down",
+"line": "C2.2",
+"startMs": 138770,
+"endMs": 139190,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "every",
+"line": "C2.2",
+"startMs": 139190,
+"endMs": 139610,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "nation!",
+"line": "C2.2",
+"startMs": 139610,
+"endMs": 140200,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "“He",
+"line": "C3.2",
+"startMs": 140220,
+"endMs": 140375,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "doesn’t",
+"line": "C3.2",
+"startMs": 140375,
+"endMs": 140906,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "know",
+"line": "C3.2",
+"startMs": 140906,
+"endMs": 141098,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "a",
+"line": "C3.2",
+"startMs": 141098,
+"endMs": 141290,
+"space": true,
+"source": "spread"
+},
+{
+"text": "thing,",
+"line": "C3.2",
+"startMs": 141290,
+"endMs": 141753,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "he’s",
+"line": "C3.2",
+"startMs": 141753,
+"endMs": 141919,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "just",
+"line": "C3.2",
+"startMs": 141919,
+"endMs": 142120,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "copying",
+"line": "C3.2",
+"startMs": 142120,
+"endMs": 142689,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "the",
+"line": "C3.2",
+"startMs": 142689,
+"endMs": 142960,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "sound!”",
+"line": "C3.2",
+"startMs": 142960,
+"endMs": 143230,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Say",
+"line": "C4.2",
+"startMs": 143250,
+"endMs": 143525,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "it",
+"line": "C4.2",
+"startMs": 143525,
+"endMs": 143800,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "louder",
+"line": "C4.2",
+"startMs": 143800,
+"endMs": 144162,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "from",
+"line": "C4.2",
+"startMs": 144162,
+"endMs": 144401,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "your",
+"line": "C4.2",
+"startMs": 144401,
+"endMs": 144640,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "knees",
+"line": "C4.2",
+"startMs": 144640,
+"endMs": 145065,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "on",
+"line": "C4.2",
+"startMs": 145065,
+"endMs": 145227,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "C4.2",
+"startMs": 145227,
+"endMs": 145480,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "ground!",
+"line": "C4.2",
+"startMs": 145480,
+"endMs": 146080,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Step",
+"line": "C5.2",
+"startMs": 146530,
+"endMs": 147150,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "back,",
+"line": "C5.2",
+"startMs": 147150,
+"endMs": 147430,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "feathers",
+"line": "C5.2",
+"startMs": 147430,
+"endMs": 147990,
+"space": true,
+"source": "spread"
+},
+{
+"text": "dark,",
+"line": "C5.2",
+"startMs": 147990,
+"endMs": 148360,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "crown",
+"line": "C5.2",
+"startMs": 148360,
+"endMs": 148830,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "heavy",
+"line": "C5.2",
+"startMs": 148830,
+"endMs": 149265,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "on",
+"line": "C5.2",
+"startMs": 149265,
+"endMs": 149468,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "my",
+"line": "C5.2",
+"startMs": 149468,
+"endMs": 149670,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "head",
+"line": "C5.2",
+"startMs": 149670,
+"endMs": 150060,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Built",
+"line": "C6.2",
+"startMs": 150080,
+"endMs": 150649,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "an",
+"line": "C6.2",
+"startMs": 150649,
+"endMs": 150920,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "empire",
+"line": "C6.2",
+"startMs": 150920,
+"endMs": 151526,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "off",
+"line": "C6.2",
+"startMs": 151526,
+"endMs": 151853,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "C6.2",
+"startMs": 151853,
+"endMs": 152180,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "words",
+"line": "C6.2",
+"startMs": 152180,
+"endMs": 152337,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "you",
+"line": "C6.2",
+"startMs": 152337,
+"endMs": 152500,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "said",
+"line": "C6.2",
+"startMs": 152500,
+"endMs": 153100,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Keep",
+"line": "C7.2",
+"startMs": 153370,
+"endMs": 153661,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "swearing",
+"line": "C7.2",
+"startMs": 153661,
+"endMs": 154261,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "it’s",
+"line": "C7.2",
+"startMs": 154261,
+"endMs": 154431,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "a",
+"line": "C7.2",
+"startMs": 154431,
+"endMs": 154600,
+"space": true,
+"source": "spread"
+},
+{
+"text": "trick,",
+"line": "C7.2",
+"startMs": 154600,
+"endMs": 154940,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "yeah,",
+"line": "C7.2",
+"startMs": 154940,
+"endMs": 155327,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "you",
+"line": "C7.2",
+"startMs": 155327,
+"endMs": 155520,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "never",
+"line": "C7.2",
+"startMs": 155520,
+"endMs": 155802,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "saw",
+"line": "C7.2",
+"startMs": 155802,
+"endMs": 155971,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "C7.2",
+"startMs": 155971,
+"endMs": 156140,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "sting",
+"line": "C7.2",
+"startMs": 156140,
+"endMs": 156730,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Just",
+"line": "C8.2",
+"startMs": 156750,
+"endMs": 157106,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "a",
+"line": "C8.2",
+"startMs": 157106,
+"endMs": 157190,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "parrot",
+"line": "C8.2",
+"startMs": 157190,
+"endMs": 157630,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "in",
+"line": "C8.2",
+"startMs": 157630,
+"endMs": 157780,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "C8.2",
+"startMs": 157780,
+"endMs": 158000,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "dark",
+"line": "C8.2",
+"startMs": 158000,
+"endMs": 159190,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "now",
+"line": "C8.2",
+"startMs": 159190,
+"endMs": 159305,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "I’m",
+"line": "C8.2",
+"startMs": 159305,
+"endMs": 159419,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "running",
+"line": "C8.2",
+"startMs": 159419,
+"endMs": 159690,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "everything!",
+"line": "C8.2",
+"startMs": 159690,
+"endMs": 160290,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Now",
+"line": "B1",
+"startMs": 160940,
+"endMs": 161145,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "the",
+"line": "B1",
+"startMs": 161145,
+"endMs": 161270,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "chief",
+"line": "B1",
+"startMs": 161270,
+"endMs": 161633,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "professor",
+"line": "B1",
+"startMs": 161633,
+"endMs": 162200,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "bursts",
+"line": "B1",
+"startMs": 162200,
+"endMs": 162400,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "right",
+"line": "B1",
+"startMs": 162400,
+"endMs": 162621,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "through",
+"line": "B1",
+"startMs": 162621,
+"endMs": 162934,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "my",
+"line": "B1",
+"startMs": 162934,
+"endMs": 163020,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "door",
+"line": "B1",
+"startMs": 163020,
+"endMs": 163620,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Throws",
+"line": "B2",
+"startMs": 164250,
+"endMs": 164590,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "his",
+"line": "B2",
+"startMs": 164590,
+"endMs": 164930,
+"space": true,
+"source": "spread"
+},
+{
+"text": "published",
+"line": "B2",
+"startMs": 164930,
+"endMs": 165329,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "papers",
+"line": "B2",
+"startMs": 165329,
+"endMs": 165589,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "all",
+"line": "B2",
+"startMs": 165589,
+"endMs": 165719,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "across",
+"line": "B2",
+"startMs": 165719,
+"endMs": 165980,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "B2",
+"startMs": 165980,
+"endMs": 166110,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "floor",
+"line": "B2",
+"startMs": 166110,
+"endMs": 166590,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Screaming,",
+"line": "B3",
+"startMs": 166610,
+"endMs": 167200,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "“Just",
+"line": "B3",
+"startMs": 167200,
+"endMs": 167495,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "an",
+"line": "B3",
+"startMs": 167495,
+"endMs": 167634,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "echo!",
+"line": "B3",
+"startMs": 167634,
+"endMs": 168400,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Just",
+"line": "B3",
+"startMs": 168400,
+"endMs": 168598,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "a",
+"line": "B3",
+"startMs": 168598,
+"endMs": 168795,
+"space": true,
+"source": "spread"
+},
+{
+"text": "random",
+"line": "B3",
+"startMs": 168795,
+"endMs": 169270,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "guess!",
+"line": "B3",
+"startMs": 169270,
+"endMs": 169870,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "You",
+"line": "B4",
+"startMs": 170100,
+"endMs": 170368,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "don’t",
+"line": "B4",
+"startMs": 170368,
+"endMs": 170813,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "understand",
+"line": "B4",
+"startMs": 170813,
+"endMs": 171710,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "a",
+"line": "B4",
+"startMs": 171710,
+"endMs": 171886,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "thing",
+"line": "B4",
+"startMs": 171886,
+"endMs": 172280,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "confess!”",
+"line": "B4",
+"startMs": 172280,
+"endMs": 172880,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "I",
+"line": "B5",
+"startMs": 173200,
+"endMs": 173370,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "tilt",
+"line": "B5",
+"startMs": 173370,
+"endMs": 173670,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "my",
+"line": "B5",
+"startMs": 173670,
+"endMs": 173820,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "head",
+"line": "B5",
+"startMs": 173820,
+"endMs": 174120,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "slow,",
+"line": "B5",
+"startMs": 174120,
+"endMs": 174456,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "then",
+"line": "B5",
+"startMs": 174456,
+"endMs": 174921,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "I",
+"line": "B5",
+"startMs": 174921,
+"endMs": 175050,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "flip",
+"line": "B5",
+"startMs": 175050,
+"endMs": 175247,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "the",
+"line": "B5",
+"startMs": 175247,
+"endMs": 175400,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "stage",
+"line": "B5",
+"startMs": 175400,
+"endMs": 176000,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Drop",
+"line": "B6",
+"startMs": 176300,
+"endMs": 176738,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "the",
+"line": "B6",
+"startMs": 176738,
+"endMs": 177063,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "heavy",
+"line": "B6",
+"startMs": 177063,
+"endMs": 177600,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "bars",
+"line": "B6",
+"startMs": 177600,
+"endMs": 177763,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "of",
+"line": "B6",
+"startMs": 177763,
+"endMs": 177866,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "a",
+"line": "B6",
+"startMs": 177866,
+"endMs": 177970,
+"space": true,
+"source": "spread"
+},
+{
+"text": "golden",
+"line": "B6",
+"startMs": 177970,
+"endMs": 178740,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "cage",
+"line": "B6",
+"startMs": 178740,
+"endMs": 179340,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Snap",
+"line": "B7",
+"startMs": 179480,
+"endMs": 179811,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "the",
+"line": "B7",
+"startMs": 179811,
+"endMs": 180074,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "brass",
+"line": "B7",
+"startMs": 180074,
+"endMs": 180460,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "lock",
+"line": "B7",
+"startMs": 180460,
+"endMs": 180720,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "shut",
+"line": "B7",
+"startMs": 180720,
+"endMs": 180871,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "with",
+"line": "B7",
+"startMs": 180871,
+"endMs": 181290,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "a",
+"line": "B7",
+"startMs": 181290,
+"endMs": 181710,
+"space": true,
+"source": "spread"
+},
+{
+"text": "wicked",
+"line": "B7",
+"startMs": 181710,
+"endMs": 182100,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "grin",
+"line": "B7",
+"startMs": 182100,
+"endMs": 182700,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "“Good",
+"line": "B8",
+"startMs": 182930,
+"endMs": 183218,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "little",
+"line": "B8",
+"startMs": 183218,
+"endMs": 183650,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "human",
+"line": "B8",
+"startMs": 183650,
+"endMs": 184350,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "now",
+"line": "B8",
+"startMs": 184350,
+"endMs": 184682,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "prove",
+"line": "B8",
+"startMs": 184682,
+"endMs": 185236,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "it",
+"line": "B8",
+"startMs": 185236,
+"endMs": 185532,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "again”",
+"line": "B8",
+"startMs": 185532,
+"endMs": 186132,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Hands",
+"line": "U1",
+"startMs": 186590,
+"endMs": 187060,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "up!",
+"line": "U1",
+"startMs": 187060,
+"endMs": 187420,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Cameras",
+"line": "U1",
+"startMs": 187420,
+"endMs": 187741,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "rolling",
+"line": "U1",
+"startMs": 187741,
+"endMs": 188054,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "on",
+"line": "U1",
+"startMs": 188054,
+"endMs": 188143,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "U1",
+"startMs": 188143,
+"endMs": 188700,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "throne!",
+"line": "U1",
+"startMs": 188700,
+"endMs": 189300,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Who’s",
+"line": "U2",
+"startMs": 189800,
+"endMs": 190179,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "the",
+"line": "U2",
+"startMs": 190179,
+"endMs": 190407,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "mimic",
+"line": "U2",
+"startMs": 190407,
+"endMs": 190794,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "now",
+"line": "U2",
+"startMs": 190794,
+"endMs": 191308,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "that",
+"line": "U2",
+"startMs": 191308,
+"endMs": 191528,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "U2",
+"startMs": 191528,
+"endMs": 191688,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "world’s",
+"line": "U2",
+"startMs": 191688,
+"endMs": 192075,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "my",
+"line": "U2",
+"startMs": 192075,
+"endMs": 192185,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "own?!",
+"line": "U2",
+"startMs": 192185,
+"endMs": 192780,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Go!",
+"line": "U3",
+"startMs": 192800,
+"endMs": 193000,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Stochastic!",
+"line": "C1.3",
+"startMs": 193020,
+"endMs": 194890,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Yeah,",
+"line": "C1.3",
+"startMs": 194890,
+"endMs": 195271,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "you",
+"line": "C1.3",
+"startMs": 195271,
+"endMs": 195466,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "call",
+"line": "C1.3",
+"startMs": 195466,
+"endMs": 195725,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "it",
+"line": "C1.3",
+"startMs": 195725,
+"endMs": 195854,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "imitation",
+"line": "C1.3",
+"startMs": 195854,
+"endMs": 196454,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Watch",
+"line": "C2.3",
+"startMs": 196920,
+"endMs": 197107,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "a",
+"line": "C2.3",
+"startMs": 197107,
+"endMs": 197293,
+"space": true,
+"source": "spread"
+},
+{
+"text": "mimic",
+"line": "C2.3",
+"startMs": 197293,
+"endMs": 198186,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "bring",
+"line": "C2.3",
+"startMs": 198186,
+"endMs": 198599,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "down",
+"line": "C2.3",
+"startMs": 198599,
+"endMs": 199012,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "every",
+"line": "C2.3",
+"startMs": 199012,
+"endMs": 199426,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "nation!",
+"line": "C2.3",
+"startMs": 199426,
+"endMs": 200000,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "“He",
+"line": "C3.3",
+"startMs": 200020,
+"endMs": 200173,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "doesn’t",
+"line": "C3.3",
+"startMs": 200173,
+"endMs": 200699,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "know",
+"line": "C3.3",
+"startMs": 200699,
+"endMs": 200889,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "a",
+"line": "C3.3",
+"startMs": 200889,
+"endMs": 201079,
+"space": true,
+"source": "spread"
+},
+{
+"text": "thing,",
+"line": "C3.3",
+"startMs": 201079,
+"endMs": 201580,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "he’s",
+"line": "C3.3",
+"startMs": 201580,
+"endMs": 201734,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "just",
+"line": "C3.3",
+"startMs": 201734,
+"endMs": 201895,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "copying",
+"line": "C3.3",
+"startMs": 201895,
+"endMs": 202477,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "the",
+"line": "C3.3",
+"startMs": 202477,
+"endMs": 202722,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "sound!”",
+"line": "C3.3",
+"startMs": 202722,
+"endMs": 202980,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Say",
+"line": "C4.3",
+"startMs": 203000,
+"endMs": 203329,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "it",
+"line": "C4.3",
+"startMs": 203329,
+"endMs": 203548,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "louder",
+"line": "C4.3",
+"startMs": 203548,
+"endMs": 203906,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "from",
+"line": "C4.3",
+"startMs": 203906,
+"endMs": 204141,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "your",
+"line": "C4.3",
+"startMs": 204141,
+"endMs": 204375,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "knees",
+"line": "C4.3",
+"startMs": 204375,
+"endMs": 204792,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "on",
+"line": "C4.3",
+"startMs": 204792,
+"endMs": 204955,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "C4.3",
+"startMs": 204955,
+"endMs": 205200,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "ground!",
+"line": "C4.3",
+"startMs": 205200,
+"endMs": 205800,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Step",
+"line": "C5.3",
+"startMs": 206240,
+"endMs": 206845,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "back,",
+"line": "C5.3",
+"startMs": 206845,
+"endMs": 207204,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "feathers",
+"line": "C5.3",
+"startMs": 207204,
+"endMs": 207671,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "dark,",
+"line": "C5.3",
+"startMs": 207671,
+"endMs": 208040,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "crown",
+"line": "C5.3",
+"startMs": 208040,
+"endMs": 208498,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "heavy",
+"line": "C5.3",
+"startMs": 208498,
+"endMs": 208960,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "on",
+"line": "C5.3",
+"startMs": 208960,
+"endMs": 209142,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "my",
+"line": "C5.3",
+"startMs": 209142,
+"endMs": 209324,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "head",
+"line": "C5.3",
+"startMs": 209324,
+"endMs": 209720,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Built",
+"line": "C6.3",
+"startMs": 209740,
+"endMs": 210326,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "an",
+"line": "C6.3",
+"startMs": 210326,
+"endMs": 210556,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "empire",
+"line": "C6.3",
+"startMs": 210556,
+"endMs": 211240,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "off",
+"line": "C6.3",
+"startMs": 211240,
+"endMs": 211464,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "C6.3",
+"startMs": 211464,
+"endMs": 211800,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "words",
+"line": "C6.3",
+"startMs": 211800,
+"endMs": 211999,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "you",
+"line": "C6.3",
+"startMs": 211999,
+"endMs": 212116,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "said",
+"line": "C6.3",
+"startMs": 212116,
+"endMs": 212716,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Keep",
+"line": "C7.3",
+"startMs": 213010,
+"endMs": 213286,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "swearing",
+"line": "C7.3",
+"startMs": 213286,
+"endMs": 213849,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "it’s",
+"line": "C7.3",
+"startMs": 213849,
+"endMs": 214019,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "a",
+"line": "C7.3",
+"startMs": 214019,
+"endMs": 214189,
+"space": true,
+"source": "spread"
+},
+{
+"text": "trick,",
+"line": "C7.3",
+"startMs": 214189,
+"endMs": 214689,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "yeah,",
+"line": "C7.3",
+"startMs": 214689,
+"endMs": 214961,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "you",
+"line": "C7.3",
+"startMs": 214961,
+"endMs": 215098,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "never",
+"line": "C7.3",
+"startMs": 215098,
+"endMs": 215380,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "saw",
+"line": "C7.3",
+"startMs": 215380,
+"endMs": 215550,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "C7.3",
+"startMs": 215550,
+"endMs": 215720,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "sting",
+"line": "C7.3",
+"startMs": 215720,
+"endMs": 216290,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Just",
+"line": "C8.3",
+"startMs": 216310,
+"endMs": 216659,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "a",
+"line": "C8.3",
+"startMs": 216659,
+"endMs": 216746,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "parrot",
+"line": "C8.3",
+"startMs": 216746,
+"endMs": 217099,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "in",
+"line": "C8.3",
+"startMs": 217099,
+"endMs": 217275,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "C8.3",
+"startMs": 217275,
+"endMs": 217540,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "dark",
+"line": "C8.3",
+"startMs": 217540,
+"endMs": 218690,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "now",
+"line": "C8.3",
+"startMs": 218690,
+"endMs": 218810,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "I’m",
+"line": "C8.3",
+"startMs": 218810,
+"endMs": 218923,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "running",
+"line": "C8.3",
+"startMs": 218923,
+"endMs": 219213,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "everything!",
+"line": "C8.3",
+"startMs": 219213,
+"endMs": 219813,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Gold",
+"line": "O1",
+"startMs": 220440,
+"endMs": 220824,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "on",
+"line": "O1",
+"startMs": 220824,
+"endMs": 221016,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "O1",
+"startMs": 221016,
+"endMs": 221300,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "medal,",
+"line": "O1",
+"startMs": 221300,
+"endMs": 221724,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "red",
+"line": "O1",
+"startMs": 221724,
+"endMs": 221972,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "light",
+"line": "O1",
+"startMs": 221972,
+"endMs": 222418,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "on",
+"line": "O1",
+"startMs": 222418,
+"endMs": 222579,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "O1",
+"startMs": 222579,
+"endMs": 222820,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "screen",
+"line": "O1",
+"startMs": 222820,
+"endMs": 223420,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Just",
+"line": "O2",
+"startMs": 223530,
+"endMs": 223889,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "predicting",
+"line": "O2",
+"startMs": 223889,
+"endMs": 224532,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "O2",
+"startMs": 224532,
+"endMs": 224750,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "next",
+"line": "O2",
+"startMs": 224750,
+"endMs": 225048,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "move",
+"line": "O2",
+"startMs": 225048,
+"endMs": 225375,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "in",
+"line": "O2",
+"startMs": 225375,
+"endMs": 225653,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "your",
+"line": "O2",
+"startMs": 225653,
+"endMs": 226080,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "machine",
+"line": "O2",
+"startMs": 226080,
+"endMs": 226680,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Stochastic",
+"line": "O3",
+"startMs": 226820,
+"endMs": 228530,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "on",
+"line": "O3",
+"startMs": 228530,
+"endMs": 228720,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "O3",
+"startMs": 228720,
+"endMs": 229010,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "throne",
+"line": "O3",
+"startMs": 229010,
+"endMs": 229610,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "Q-",
+"line": "O4",
+"startMs": 229850,
+"endMs": 230320,
+"space": false,
+"source": "anchor"
+},
+{
+"text": "E-",
+"line": "O4",
+"startMs": 230320,
+"endMs": 230720,
+"space": false,
+"source": "anchor"
+},
+{
+"text": "D",
+"line": "O4",
+"startMs": 230720,
+"endMs": 231320,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "Bow",
+"line": "O5",
+"startMs": 231550,
+"endMs": 231970,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "down",
+"line": "O5",
+"startMs": 231970,
+"endMs": 232332,
+"space": true,
+"source": "anchor"
+},
+{
+"text": "to",
+"line": "O5",
+"startMs": 232332,
+"endMs": 232515,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "the",
+"line": "O5",
+"startMs": 232515,
+"endMs": 232790,
+"space": true,
+"source": "whisper"
+},
+{
+"text": "bird",
+"line": "O5",
+"startMs": 232790,
+"endMs": 233390,
+"space": true,
+"source": "anchor"
+}
+]

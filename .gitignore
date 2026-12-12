@@ -1,0 +1,24 @@
+# Renders and generated output (kept out of the repo on purpose)
+renders/
+video/out/
+
+# Local-only model file (141 MB, over GitHub's 100 MB per-file limit)
+tools/models/
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Blender autosave backups
+*.blend1
+*.blend2
+
+# Environment, OS junk, logs, runtime locks
+.env
+.DS_Store
+Thumbs.db
+*.log
+.claude/scheduled_tasks.lock

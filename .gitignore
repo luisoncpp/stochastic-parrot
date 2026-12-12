@@ -2,9 +2,6 @@
 renders/
 video/out/
 
-# Local-only model file (141 MB, over GitHub's 100 MB per-file limit)
-tools/models/
-
 # Dependencies and caches
 node_modules/
 __pycache__/
